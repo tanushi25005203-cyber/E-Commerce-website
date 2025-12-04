@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - Trendy Online Store</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff3e6;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2em;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffe6eb;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #ff6a88, #ff99ac);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      background: linear-gradient(45deg, #fbd786, #f7797d);
+      border: none;
+      padding: 15px 35px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #333;
+      transition: all 0.3s;
+    }
+
+    .hero button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(45deg, #f7797d, #fbd786);
+    }
+
+    /* Product Section */
+    .products {
+      padding: 70px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .product img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .product-info h3 {
+      margin-bottom: 10px;
+      font-size: 1.2em;
+      color: #333;
+    }
+
+    .product-info p {
+      color: #777;
+      margin-bottom: 15px;
+      font-size: 1em;
+    }
+
+    .product-info button {
+      background: linear-gradient(90deg, #89f7fe, #66a6ff);
+      border: none;
+      padding: 10px 25px;
+      border-radius: 25px;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .product-info button:hover {
+      transform: scale(1.08);
+      background: linear-gradient(90deg, #66a6ff, #89f7fe);
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 40px;
+      font-size: 0.95em;
+    }
+
+    footer a {
+      color: #ffdfec;
+      text-decoration: underline;
+      margin: 0 8px;
+    }
+
+    /* Colorful Card Backgrounds */
+    .p1 { background: linear-gradient(135deg, #ffecd2, #fcb69f); }
+    .p2 { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); }
+    .p3 { background: linear-gradient(135deg, #f6d365, #fda085); }
+    .p4 { background: linear-gradient(135deg, #fbc2eb, #a6c1ee); }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ShopEase</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cart 🛒</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Shop the Latest Trends</h2>
+    <p>Stylish. Affordable. Unforgettable.</p>
+    <button>Start Shopping</button>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="products">
+    <div class="product p1">
+      <img src="images/6_95587271-5b56-47e9-bb0f-0a1f8263dc79.webp" alt="Smartwatch">
+      <div class="product-info">
+        <h3>Smartwatch</h3>
+        <p>$59.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product p2">
+      <img src="images/modern-headphones-displayed-elegantly-soft-blue-background-showcasing-tech-gadgets_908344-97937.avif" alt="Headphones">
+      <div class="product-info">
+        <h3>Wireless Headphones</h3>
+        <p>$79.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product p3">
+      <img src="images/OG-27_OG-27_WHT_0_64b8f136-f72b-403b-99b4-ef03fe2b2db9.webp" alt="Sneakers">
+      <div class="product-info">
+        <h3>Running Sneakers</h3>
+        <p>$49.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product p4">
+      <img src="images/photo-1509762774605-f07235a08f1f.jpeg" alt="Backpack">
+      <div class="product-info">
+        <h3>Stylish Backpack</h3>
+        <p>$39.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ShopEase. Designed with 💛 for shoppers worldwide.  
+    <a href="#">Privacy</a> | <a href="#">Terms</a></p>
+  </footer>
+
+</body>
+</html>
